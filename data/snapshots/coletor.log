@@ -1815,3 +1815,7 @@
 2026-12-01 04:03:13,450 [INFO]   VIX        ^VIX      ultimo fechamento diario: 2026-11-30 = 21.9600
 2026-12-01 04:03:13,452 [INFO] Salvo: /home/runner/work/iosi-experimentos/iosi-experimentos/data/snapshots/2026-12-01_10h30.csv (169 linhas)
 2026-12-01 04:03:13,456 [ERROR] Falhas: BOVA11.SA (5m)
+2026-12-01 10:26:06,290 [WARNING] Supabase desativado: SUPABASE_URL ou SUPABASE_SERVICE_ROLE_KEY ausente (so os CSVs serao gravados)
+2026-12-01 10:26:06,290 [INFO] Coleta 'noite' iniciada em 2026-12-01 07:26:06.290182-03:00
+2026-12-01 10:26:06,692 [WARNING]   BOVA11: sem barra diaria nem candles de 5m em 2026-12-01 (sem pregao?)
+2026-12-01 10:26:06,693 [ERROR] Falhas: BOVA11.SA (sem pregao)
