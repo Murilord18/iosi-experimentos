@@ -1,0 +1,72 @@
+{
+  "data": "2026-12-03",
+  "status": "ok",
+  "gerado_em": "2026-12-03 12:01:13-0300",
+  "fech_anterior": 170.1699981689453,
+  "data_fech_anterior": "2026-12-02",
+  "fonte_fech_anterior": "yahoo_1d",
+  "gap_prev_9h": -0.004173325682213824,
+  "gap_prev_9h15": -0.003060184026793531,
+  "fonte_gap_card": "snapshot 9h15 (2026-12-03_9h15.csv)",
+  "gap_previsto": -0.003060184026793531,
+  "abertura_esperada": 169.64924665870922,
+  "amplitude_prevista": 0.018348196286974983,
+  "amplitude_prevista_rs": 3.1127576776314316,
+  "faixa_inferior": 166.09303268591268,
+  "faixa_superior": 172.98266557404793,
+  "faixa_k_inf": 1.142464123806305,
+  "faixa_k_sup": 1.070889307989812,
+  "faixa_cobertura_alvo": 0.8,
+  "faixa_cobertura_card": 0.7,
+  "prob_lateral": 0.6111067461972652,
+  "baselines": {
+    "amplitude_har_5d": 0.026208112879702948,
+    "gap_zero": 0.0,
+    "taxa_lateral_252d": 0.7103174603174603
+  },
+  "modelos": {
+    "gap": {
+      "modelo": "ridge_EWZ",
+      "treino_ate": "2026-10-16"
+    },
+    "amplitude": {
+      "modelo": "HAR+VIX_ols_log",
+      "treino_ate": "2026-10-16"
+    },
+    "lateral": {
+      "modelo": "logit_HAR+VIX | movel_5a",
+      "treino_ate": "2026-10-16"
+    }
+  },
+  "features": {
+    "har_1d": 0.012104293967539198,
+    "har_5d": 0.026208112879702948,
+    "har_22d": 0.017686775947133918,
+    "vix_nivel_t1": 18.3799991607666,
+    "abs_ret_bova11_t1": 0.009891179359626245,
+    "abs_ret_sp500_t1": 0.00039712995461160805,
+    "taxa_lateral_252d": 0.7103174603174603
+  },
+  "overnight_9h": {
+    "var_on_EWZ": -0.009313849518774897,
+    "var_on_ES_FUT": -0.009744091169628155,
+    "var_on_VIX": 0.13220894538247796,
+    "var_on_BRENT_FUT": -0.04426729402755991,
+    "idade_EWZ_h": 0.0,
+    "idade_ES_FUT_h": 0.0,
+    "idade_VIX_h": 0.0,
+    "idade_BRENT_FUT_h": 0.0
+  },
+  "overnight_9h15": {
+    "var_on_EWZ": -0.00683014612946764,
+    "idade_EWZ_h": 0.16666666666666666,
+    "var_on_ES_FUT": -0.009845240904952979,
+    "idade_ES_FUT_h": 0.16666666666666666,
+    "var_on_VIX": 0.11697508797470535,
+    "idade_VIX_h": 0.25,
+    "var_on_BRENT_FUT": -0.04342809098021405,
+    "idade_BRENT_FUT_h": 0.16666666666666666
+  },
+  "simulacao": false,
+  "alerta_formatado_telegram": "📊 IOSI | BOVA11 | 03/12/2026 (9h15)\nFech. anterior (02/12): R$ 170,17\nAbertura esperada: R$ 169,65 (gap -0,31%, base EWZ 9h15)\nAmplitude esperada: 1,83% ≈ R$ 3,11\nFaixa provável (~70% dos dias): R$ 166,09 a R$ 172,98\nDia lateral (|fech−abert| < 1%): 61% (últimos 252 pregões: 71%)\n⚠️ A direção do fechamento não é prevista."
+}
