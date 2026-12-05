@@ -2064,3 +2064,7 @@
 2026-12-04 19:00:04,643 [INFO]   BOVA11: 83 candles de 5m no pregao de 2026-12-04
 2026-12-04 19:00:04,971 [INFO]   BOVA11 2026-12-04: O=167.95 H=169.36 L=167.51 C=167.55 (barra diaria)
 2026-12-04 19:00:04,974 [INFO] Salvo: /home/azureuser/iosi-experimentos/data/snapshots/2026-12-04_19h.csv (84 linhas)
+2026-12-05 03:22:10,531 [WARNING] Supabase desativado: SUPABASE_URL ou SUPABASE_SERVICE_ROLE_KEY ausente (so os CSVs serao gravados)
+2026-12-05 03:22:10,531 [INFO] Coleta 'noite' iniciada em 2026-12-05 00:22:10.531721-03:00
+2026-12-05 03:22:11,227 [WARNING]   BOVA11: sem barra diaria nem candles de 5m em 2026-12-05 (sem pregao?)
+2026-12-05 03:22:11,227 [ERROR] Falhas: BOVA11.SA (sem pregao)
