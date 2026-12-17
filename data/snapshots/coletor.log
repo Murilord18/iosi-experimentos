@@ -2647,3 +2647,16 @@
 2026-12-17 10:40:13,335 [INFO]   ES_FUT     ES=F      ultimo fechamento diario: 2026-12-16 = 6972.2500
 2026-12-17 10:40:13,657 [INFO]   VIX        ^VIX      ultimo fechamento diario: 2026-12-16 = 23.7700
 2026-12-17 10:40:13,661 [INFO] Salvo: /home/azureuser/iosi-experimentos/data/snapshots/2026-12-17_10h30.csv (366 linhas)
+2026-12-17 17:54:06,619 [WARNING] Supabase desativado: SUPABASE_URL ou SUPABASE_SERVICE_ROLE_KEY ausente (so os CSVs serao gravados)
+2026-12-17 17:54:06,619 [INFO] Coleta 'manha' iniciada em 2026-12-17 14:54:06.619245-03:00
+2026-12-17 17:54:06,905 [INFO]   EWZ        EWZ     109 candles de 5m | ultimo fim: 2026-12-17 14:50:00-03:00
+2026-12-17 17:54:07,037 [INFO]   ES_FUT     ES=F    260 candles de 5m | ultimo fim: 2026-12-17 14:45:00-03:00
+2026-12-17 17:54:07,148 [INFO]   VIX        ^VIX    140 candles de 5m | ultimo fim: 2026-12-17 14:40:00-03:00
+2026-12-17 17:54:07,270 [INFO]   BRENT_FUT  BZ=F    247 candles de 5m | ultimo fim: 2026-12-17 14:45:00-03:00
+2026-12-17 17:54:07,380 [INFO]   BOVA11     BOVA11.SA ultimo fechamento diario: 2026-12-16 = 161.0500
+2026-12-17 17:54:07,466 [INFO]   EWZ        EWZ       ultimo fechamento diario: 2026-12-16 = 28.7800
+2026-12-17 17:54:07,541 [INFO]   ES_FUT     ES=F      ultimo fechamento diario: 2026-12-16 = 6972.2500
+2026-12-17 17:54:07,609 [INFO]   VIX        ^VIX      ultimo fechamento diario: 2026-12-16 = 23.7700
+2026-12-17 17:54:07,678 [INFO]   BRENT_FUT  BZ=F      ultimo fechamento diario: 2026-12-16 = 86.1800
+2026-12-17 17:54:07,679 [WARNING] Arquivo do dia ja existe; gravando em 2026-12-17_9h15_145406.csv
+2026-12-17 17:54:07,685 [INFO] Salvo: /home/runner/work/iosi-experimentos/iosi-experimentos/data/snapshots/2026-12-17_9h15_145406.csv (761 linhas)
