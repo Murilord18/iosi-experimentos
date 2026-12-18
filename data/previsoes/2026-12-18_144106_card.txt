@@ -1,0 +1,7 @@
+📊 IOSI | BOVA11 | 18/12/2026 (9h15)
+Fech. anterior (17/12): R$ 162,69
+Abertura esperada: R$ 162,44 (gap -0,15%, base EWZ 9h15)
+Amplitude esperada: 1,35% ≈ R$ 2,20
+Faixa provável (~70% dos dias): R$ 159,93 a R$ 164,80
+Dia lateral (|fech−abert| < 1%): 70% (últimos 252 pregões: 73%)
+⚠️ A direção do fechamento não é prevista.
