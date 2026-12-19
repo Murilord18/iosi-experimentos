@@ -2746,3 +2746,9 @@
 2026-12-18 19:00:05,920 [INFO]   BOVA11: 83 candles de 5m no pregao de 2026-12-18
 2026-12-18 19:00:06,237 [INFO]   BOVA11 2026-12-18: O=162.01 H=162.85 L=161.20 C=162.30 (barra diaria)
 2026-12-18 19:00:06,240 [INFO] Salvo: /home/azureuser/iosi-experimentos/data/snapshots/2026-12-18_19h.csv (84 linhas)
+2026-12-19 01:01:48,920 [WARNING] Supabase desativado: SUPABASE_URL ou SUPABASE_SERVICE_ROLE_KEY ausente (so os CSVs serao gravados)
+2026-12-19 01:01:48,920 [INFO] Coleta 'noite' iniciada em 2026-12-18 22:01:48.920655-03:00
+2026-12-19 01:01:49,543 [INFO]   BOVA11: 83 candles de 5m no pregao de 2026-12-18
+2026-12-19 01:01:49,667 [INFO]   BOVA11 2026-12-18: O=162.01 H=162.85 L=161.20 C=162.30 (barra diaria)
+2026-12-19 01:01:49,668 [WARNING] Arquivo do dia ja existe; gravando em 2026-12-18_19h_220148.csv
+2026-12-19 01:01:49,670 [INFO] Salvo: /home/runner/work/iosi-experimentos/iosi-experimentos/data/snapshots/2026-12-18_19h_220148.csv (84 linhas)
