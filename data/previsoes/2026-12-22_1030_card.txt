@@ -1,0 +1,9 @@
+📊 IOSI | BOVA11 | 22/12/2026 (leitura das 10h30)
+Fech. anterior (21/12): R$ 165,32 (aprox., candles de 1h)
+Abertura real: R$ 162,64 (gap -1,62%)
+Preço às 10h25 (último candle até 10h30): R$ 163,13 (+0,30% desde a abertura)
+Máx./mín. até 10h30: R$ 163,15 / R$ 162,52
+Amplitude esperada do dia: 1,40% ≈ R$ 2,27
+Faixa provável até o fechamento (~78% dos dias): R$ 160,05 a R$ 165,07
+Dia lateral (|fech−abert| < 1%): 73% (últimos 252 pregões: 73%)
+⚠️ A direção do fechamento não é prevista.
