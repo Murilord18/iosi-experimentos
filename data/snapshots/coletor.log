@@ -3144,3 +3144,15 @@
 2026-12-29 04:08:18,632 [INFO] Coleta 'noite' iniciada em 2026-12-29 01:08:18.632032-03:00
 2026-12-29 04:08:19,662 [WARNING]   BOVA11: sem barra diaria nem candles de 5m em 2026-12-29 (sem pregao?)
 2026-12-29 04:08:19,662 [ERROR] Falhas: BOVA11.SA (sem pregao)
+2026-12-29 09:10:04,933 [WARNING] Supabase desativado: SUPABASE_URL ou SUPABASE_SERVICE_ROLE_KEY ausente (so os CSVs serao gravados)
+2026-12-29 09:10:04,933 [INFO] Coleta 'manha' iniciada em 2026-12-29 09:10:04.933356-03:00
+2026-12-29 09:10:06,870 [INFO]   EWZ        EWZ      43 candles de 5m | ultimo fim: 2026-12-29 07:35:00-03:00
+2026-12-29 09:10:07,597 [INFO]   ES_FUT     ES=F    192 candles de 5m | ultimo fim: 2026-12-29 09:05:00-03:00
+2026-12-29 09:10:08,266 [INFO]   VIX        ^VIX     72 candles de 5m | ultimo fim: 2026-12-29 09:00:00-03:00
+2026-12-29 09:10:08,973 [INFO]   BRENT_FUT  BZ=F    185 candles de 5m | ultimo fim: 2026-12-29 09:05:00-03:00
+2026-12-29 09:10:09,590 [INFO]   BOVA11     BOVA11.SA ultimo fechamento diario: 2026-12-28 = 164.5800
+2026-12-29 09:10:10,220 [INFO]   EWZ        EWZ       ultimo fechamento diario: 2026-12-28 = 30.1200
+2026-12-29 09:10:10,822 [INFO]   ES_FUT     ES=F      ultimo fechamento diario: 2026-12-28 = 7480.2500
+2026-12-29 09:10:11,436 [INFO]   VIX        ^VIX      ultimo fechamento diario: 2026-12-28 = 15.4300
+2026-12-29 09:10:12,040 [INFO]   BRENT_FUT  BZ=F      ultimo fechamento diario: 2026-12-28 = 90.1500
+2026-12-29 09:10:12,046 [INFO] Salvo: /home/azureuser/iosi-experimentos/data/snapshots/2026-12-29_9h15.csv (497 linhas)
