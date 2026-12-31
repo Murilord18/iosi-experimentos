@@ -3337,3 +3337,7 @@
 2026-12-31 20:39:00,529 [WARNING] Arquivo do dia ja existe; gravando em 2026-12-31_10h30_173829.csv
 2026-12-31 20:39:00,531 [INFO] Salvo: /home/runner/work/iosi-experimentos/iosi-experimentos/data/snapshots/2026-12-31_10h30_173829.csv (129 linhas)
 2026-12-31 20:39:00,535 [ERROR] Falhas: ES=F
+2026-12-31 19:00:03,004 [WARNING] Supabase desativado: SUPABASE_URL ou SUPABASE_SERVICE_ROLE_KEY ausente (so os CSVs serao gravados)
+2026-12-31 19:00:03,004 [INFO] Coleta 'noite' iniciada em 2026-12-31 19:00:03.004216-03:00
+2026-12-31 19:00:05,140 [WARNING]   BOVA11: sem barra diaria nem candles de 5m em 2026-12-31 (sem pregao?)
+2026-12-31 19:00:05,140 [ERROR] Falhas: BOVA11.SA (sem pregao)
