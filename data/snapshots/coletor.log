@@ -3403,3 +3403,7 @@
 2027-01-01 19:00:03,064 [INFO] Coleta 'noite' iniciada em 2027-01-01 19:00:03.064914-03:00
 2027-01-01 19:00:05,260 [WARNING]   BOVA11: sem barra diaria nem candles de 5m em 2027-01-01 (sem pregao?)
 2027-01-01 19:00:05,260 [ERROR] Falhas: BOVA11.SA (sem pregao)
+2027-01-02 02:26:25,359 [WARNING] Supabase desativado: SUPABASE_URL ou SUPABASE_SERVICE_ROLE_KEY ausente (so os CSVs serao gravados)
+2027-01-02 02:26:25,359 [INFO] Coleta 'noite' iniciada em 2027-01-01 23:26:25.359537-03:00
+2027-01-02 02:26:26,023 [WARNING]   BOVA11: sem barra diaria nem candles de 5m em 2027-01-01 (sem pregao?)
+2027-01-02 02:26:26,023 [ERROR] Falhas: BOVA11.SA (sem pregao)
